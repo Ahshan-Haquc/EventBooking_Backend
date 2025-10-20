@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node ./src/server.js",
-    "dev": "ts-node ./src/server.ts"
+    "build": "node init && tsc",
+    "start": "node init && node ./src/server.js",
+    "dev": "node init && ts-node ./src/server.ts"
   },
   "repository": {
     "type": "git",
@@ -20,15 +20,18 @@
   },
   "homepage": "https://github.com/Ahshan-Haquc/EventBooking_Backend#readme",
   "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
     "@types/express": "^5.0.3",
     "@types/node": "^24.8.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "mongoose": "^8.19.1",
+    "node-fetch": "^3.3.2",
     "nodemon": "^3.1.10"
   }
 }
